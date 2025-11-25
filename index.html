@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Komputer Dasar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <h1>💻 Belajar Komputer Dasar</h1>
+            <nav id="nav-menu" style="display: none;">
+                <button onclick="showPage('home')" class="nav-btn">Beranda</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Halaman Utama -->
+        <section id="home" class="page active">
+            <div class="container">
+                <div class="hero">
+                    <h2>Belajar Komputer Dasar</h2>
+                    <p class="subtitle">Website Pembelajaran Dasar-dasar Komputer untuk Pemula</p>
+                </div>
+                
+                <div class="card-grid">
+                    <div class="card" onclick="showPage('pengantar')">
+                        <div class="card-icon">📚</div>
+                        <h3>Pengantar Komputer</h3>
+                        <p>Pelajari dasar-dasar tentang komputer</p>
+                    </div>
+                    
+                    <div class="card" onclick="showPage('hardware')">
+                        <div class="card-icon">🔧</div>
+                        <h3>Belajar Hardware</h3>
+                        <p>Kenali komponen-komponen komputer</p>
+                    </div>
+                    
+                    <div class="card" onclick="showPage('software')">
+                        <div class="card-icon">💿</div>
+                        <h3>Belajar Software</h3>
+                        <p>Pahami sistem operasi dan aplikasi</p>
+                    </div>
+                    
+                    <div class="card" onclick="showPage('quiz')">
+                        <div class="card-icon">✏️</div>
+                        <h3>Latihan Interaktif</h3>
+                        <p>Uji pemahaman Anda dengan quiz</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman Pengantar Komputer -->
+        <section id="pengantar" class="page">
+            <div class="container">
+                <div class="content-wrapper fade-in">
+                    <h2>📚 Pengantar Komputer</h2>
+                    
+                    <div class="content-box">
+                        <h3>Apa itu Komputer?</h3>
+                        <p>Komputer adalah perangkat elektronik yang dapat menerima, memproses, menyimpan, dan mengeluarkan data. Komputer bekerja berdasarkan instruksi yang diberikan oleh pengguna atau program.</p>
+                        
+                        <p><strong>Sejarah Singkat:</strong> Komputer pertama kali diciptakan pada tahun 1940-an dan berukuran sebesar ruangan. Sekarang, komputer bisa muat di saku kita (smartphone)!</p>
+                        
+                        <p><strong>Karakteristik Komputer:</strong></p>
+                        <ul class="fancy-list" style="list-style: none;">
+                            <li>⚡ <strong>Kecepatan Tinggi:</strong> Dapat memproses jutaan instruksi per detik</li>
+                            <li>🎯 <strong>Akurasi:</strong> Memberikan hasil yang presisi dan konsisten</li>
+                            <li>💪 <strong>Daya Tahan:</strong> Dapat bekerja berjam-jam tanpa lelah</li>
+                            <li>💾 <strong>Penyimpanan Besar:</strong> Menyimpan data dalam jumlah sangat besar</li>
+                            <li>🔄 <strong>Otomatis:</strong> Dapat bekerja otomatis sesuai program</li>
+                        </ul>
+                        
+                        <div class="highlight-box">
+                            <p><strong>Komputer = Mesin Pintar yang Membantu Pekerjaan Manusia</strong></p>
+                        </div>
+                    </div>
+
+                    <div class="content-box">
+                        <h3>Fungsi Komputer</h3>
+                        <ul class="fancy-list">
+                            <li>📝 <strong>Mengolah Data:</strong> Menghitung, menganalisis, dan memproses informasi dengan cepat dan akurat. Contoh: membuat laporan keuangan, analisis statistik.</li>
+                            <li>💾 <strong>Menyimpan Informasi:</strong> Menyimpan file, dokumen, foto, dan video dalam jumlah besar. 1 TB = 1000 GB = 1.000.000 MB!</li>
+                            <li>🌐 <strong>Komunikasi:</strong> Menghubungkan kita dengan orang lain melalui internet, email, video call, dan media sosial.</li>
+                            <li>🎮 <strong>Entertainment:</strong> Bermain game, menonton video streaming (Netflix, YouTube), mendengarkan musik (Spotify).</li>
+                            <li>🎨 <strong>Kreativitas:</strong> Mengedit foto, video, membuat desain grafis, animasi, dan konten digital.</li>
+                            <li>📚 <strong>Pendidikan:</strong> E-learning, kursus online, membaca e-book, dan mengakses informasi pengetahuan.</li>
+                            <li>💼 <strong>Pekerjaan:</strong> Membuat presentasi, mengelola database, administrasi kantor, dan produktivitas.</li>
+                            <li>🏦 <strong>Transaksi:</strong> Internet banking, belanja online, pembayaran digital, dan e-commerce.</li>
+                            <li>🏥 <strong>Kesehatan:</strong> Rekam medis digital, analisis kesehatan, monitoring pasien.</li>
+                            <li>🔬 <strong>Penelitian:</strong> Simulasi ilmiah, pemodelan, dan analisis data penelitian.</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-box">
+                        <h3>Cara Komputer Bekerja</h3>
+                        <div class="process-flow">
+                            <div class="process-step">
+                                <div class="step-number">1</div>
+                                <h4>INPUT</h4>
+                                <p>Menerima data melalui keyboard, mouse, microphone, dll</p>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="process-step">
+                                <div class="step-number">2</div>
+                                <h4>PROSES</h4>
+                                <p>CPU memproses data sesuai instruksi</p>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="process-step">
+                                <div class="step-number">3</div>
+                                <h4>OUTPUT</h4>
+                                <p>Menampilkan hasil di monitor, printer, speaker</p>
+                            </div>
+                            <div class="arrow">→</div>
+                            <div class="process-step">
+                                <div class="step-number">4</div>
+                                <h4>STORAGE</h4>
+                                <p>Menyimpan data di harddisk atau SSD</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-box">
+                        <h3>Jenis-Jenis Komputer</h3>
+                        
+                        <div style="margin-bottom: 1.5rem;">
+                            <h4 style="color: #667eea; margin-bottom: 0.5rem;">Berdasarkan Ukuran & Kemampuan:</h4>
+                            <ul class="fancy-list" style="list-style: none;">
+                                <li>🏢 <strong>Supercomputer:</strong> Komputer tercepat untuk penelitian ilmiah & simulasi</li>
+                                <li>🏛️ <strong>Mainframe:</strong> Komputer besar untuk perusahaan & bank</li>
+                                <li>🖥️ <strong>Desktop PC:</strong> Komputer meja untuk rumah & kantor</li>
+                                <li>💻 <strong>Laptop:</strong> Komputer portable yang bisa dibawa kemana-mana</li>
+                                <li>📟 <strong>Tablet:</strong> Komputer layar sentuh tanpa keyboard fisik</li>
+                                <li>📱 <strong>Smartphone:</strong> Komputer saku dengan kemampuan telepon</li>
+                            </ul>
+                        </div>
+                        
+                        <h4 style="color: #764ba2; margin-bottom: 1rem;">Contoh Perangkat Komputer Modern:</h4>
+                        <div class="device-grid">
+                            <div class="device-item">
+                                <span class="device-emoji">🖥️</span>
+                                <p><strong>Desktop PC</strong></p>
+                                <small>Performa tinggi, mudah upgrade</small>
+                            </div>
+                            <div class="device-item">
+                                <span class="device-emoji">💻</span>
+                                <p><strong>Laptop</strong></p>
+                                <small>Portabel, praktis</small>
+                            </div>
+                            <div class="device-item">
+                                <span class="device-emoji">📱</span>
+                                <p><strong>Smartphone</strong></p>
+                                <small>Komputer saku</small>
+                            </div>
+                            <div class="device-item">
+                                <span class="device-emoji">⌚</span>
+                                <p><strong>Smartwatch</strong></p>
+                                <small>Komputer jam tangan</small>
+                            </div>
+                            <div class="device-item">
+                                <span class="device-emoji">📟</span>
+                                <p><strong>Tablet</strong></p>
+                                <small>Layar sentuh besar</small>
+                            </div>
+                            <div class="device-item">
+                                <span class="device-emoji">🎮</span>
+                                <p><strong>Gaming Console</strong></p>
+                                <small>Khusus bermain game</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="content-box">
+                        <h3>Komponen Dasar Komputer</h3>
+                        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                            <div style="background: white; padding: 1rem; border-radius: 8px;">
+                                <h4 style="color: #667eea;">🔌 Hardware</h4>
+                                <p style="font-size: 0.9rem;">Perangkat keras yang bisa dilihat dan disentuh (CPU, Monitor, Keyboard)</p>
+                            </div>
+                            <div style="background: white; padding: 1rem; border-radius: 8px;">
+                                <h4 style="color: #667eea;">💿 Software</h4>
+                                <p style="font-size: 0.9rem;">Program dan aplikasi yang menjalankan komputer (Windows, Chrome, Word)</p>
+                            </div>
+                            <div style="background: white; padding: 1rem; border-radius: 8px;">
+                                <h4 style="color: #667eea;">👤 Brainware</h4>
+                                <p style="font-size: 0.9rem;">Manusia yang mengoperasikan komputer (pengguna, programmer, teknisi)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="showPage('home')" class="btn-back">← Kembali ke Beranda</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman Belajar Hardware -->
+        <section id="hardware" class="page">
+            <div class="container">
+                <div class="content-wrapper fade-in">
+                    <h2>🔧 Belajar Hardware</h2>
+                    <p class="page-desc">Klik pada setiap komponen untuk mempelajari lebih detail</p>
+                    
+                    <div class="hardware-grid">
+                        <div class="hardware-card" onclick="showHardwareModal('cpu')">
+                            <div class="hardware-icon">🧠</div>
+                            <h3>CPU</h3>
+                            <p>Processor</p>
+                        </div>
+                        
+                        <div class="hardware-card" onclick="showHardwareModal('monitor')">
+                            <div class="hardware-icon">🖥️</div>
+                            <h3>Monitor</h3>
+                            <p>Layar Tampilan</p>
+                        </div>
+                        
+                        <div class="hardware-card" onclick="showHardwareModal('keyboard')">
+                            <div class="hardware-icon">⌨️</div>
+                            <h3>Keyboard</h3>
+                            <p>Papan Ketik</p>
+                        </div>
+                        
+                        <div class="hardware-card" onclick="showHardwareModal('mouse')">
+                            <div class="hardware-icon">🖱️</div>
+                            <h3>Mouse</h3>
+                            <p>Alat Penunjuk</p>
+                        </div>
+                        
+                        <div class="hardware-card" onclick="showHardwareModal('ram')">
+                            <div class="hardware-icon">💾</div>
+                            <h3>RAM</h3>
+                            <p>Memory</p>
+                        </div>
+                        
+                        <div class="hardware-card" onclick="showHardwareModal('storage')">
+                            <div class="hardware-icon">💿</div>
+                            <h3>Harddisk/SSD</h3>
+                            <p>Penyimpanan</p>
+                        </div>
+                        
+                        <div class="hardware-card" onclick="showHardwareModal('motherboard')">
+                            <div class="hardware-icon">🔌</div>
+                            <h3>Motherboard</h3>
+                            <p>Papan Induk</p>
+                        </div>
+                        
+                        <div class="hardware-card" onclick="showHardwareModal('psu')">
+                            <div class="hardware-icon">⚡</div>
+                            <h3>Power Supply</h3>
+                            <p>Catu Daya</p>
+                        </div>
+                    </div>
+
+                    <button onclick="showPage('home')" class="btn-back">← Kembali ke Beranda</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman Belajar Software -->
+        <section id="software" class="page">
+            <div class="container">
+                <div class="content-wrapper fade-in">
+                    <h2>💿 Belajar Software</h2>
+                    
+                    <div class="software-section">
+                        <h3>🖥️ Software Sistem Operasi (OS)</h3>
+                        <p class="section-desc">Sistem operasi adalah software utama yang mengelola seluruh komponen komputer</p>
+                        
+                        <div class="software-grid">
+                            <div class="software-card">
+                                <div class="software-icon">🪟</div>
+                                <h4>Windows</h4>
+                                <p><strong>Pengembang:</strong> Microsoft<br>
+                                <strong>Kelebihan:</strong> Paling populer (75% market share), mudah digunakan, kompatibel dengan hampir semua software dan game, support hardware luas.<br>
+                                <strong>Versi:</strong> Windows 10, Windows 11<br>
+                                <strong>Cocok untuk:</strong> Gaming, perkantoran, penggunaan sehari-hari, pemula.</p>
+                            </div>
+                            
+                            <div class="software-card">
+                                <div class="software-icon">🐧</div>
+                                <h4>Linux</h4>
+                                <p><strong>Pengembang:</strong> Open Source Community<br>
+                                <strong>Kelebihan:</strong> GRATIS, open-source, sangat aman dari virus, stabil, customizable, ringan, banyak distro pilihan.<br>
+                                <strong>Distro Populer:</strong> Ubuntu, Linux Mint, Fedora, Debian<br>
+                                <strong>Cocok untuk:</strong> Programming, server, pengguna advanced, IT professional.</p>
+                            </div>
+                            
+                            <div class="software-card">
+                                <div class="software-icon">🍎</div>
+                                <h4>MacOS</h4>
+                                <p><strong>Pengembang:</strong> Apple Inc.<br>
+                                <strong>Kelebihan:</strong> Desain UI elegan, performa smooth, integrasi sempurna dengan iPhone/iPad, aman, stabil.<br>
+                                <strong>Kekurangan:</strong> Hanya untuk komputer Apple (Mac)<br>
+                                <strong>Cocok untuk:</strong> Desain grafis, video editing, musik production, content creator.</p>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 1.5rem; padding: 1rem; background: white; border-radius: 10px;">
+                            <h4 style="color: #667eea; margin-bottom: 0.5rem;">💡 Fungsi Sistem Operasi:</h4>
+                            <ul style="list-style: none; padding-left: 0;">
+                                <li>✓ Mengelola hardware (CPU, RAM, Storage)</li>
+                                <li>✓ Menyediakan interface untuk pengguna (GUI)</li>
+                                <li>✓ Menjalankan dan mengatur aplikasi</li>
+                                <li>✓ Mengelola file dan folder</li>
+                                <li>✓ Keamanan dan manajemen user</li>
+                                <li>✓ Networking dan koneksi internet</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="software-section">
+                        <h3>📱 Software Aplikasi</h3>
+                        <p class="section-desc">Program yang digunakan untuk menyelesaikan tugas-tugas tertentu</p>
+                        
+                        <h4 style="color: #764ba2; margin: 1.5rem 0 1rem;">📝 Aplikasi Produktivitas</h4>
+                        <div class="software-grid">
+                            <div class="software-card">
+                                <div class="software-icon">📝</div>
+                                <h4>Microsoft Word</h4>
+                                <p><strong>Kategori:</strong> Word Processor<br>
+                                <strong>Fungsi:</strong> Membuat dokumen, surat, laporan, skripsi, CV.<br>
+                                <strong>Fitur:</strong> Formatting text, tabel, gambar, mail merge, spelling check.<br>
+                                <strong>Alternatif:</strong> Google Docs (online, gratis), LibreOffice Writer (gratis).</p>
+                            </div>
+                            
+                            <div class="software-card">
+                                <div class="software-icon">📊</div>
+                                <h4>Microsoft Excel</h4>
+                                <p><strong>Kategori:</strong> Spreadsheet<br>
+                                <strong>Fungsi:</strong> Mengolah data, perhitungan, membuat grafik, analisis data.<br>
+                                <strong>Fitur:</strong> Formula, pivot table, chart, data analysis.<br>
+                                <strong>Cocok untuk:</strong> Akuntansi, keuangan, inventory, statistik.</p>
+                            </div>
+                            
+                            <div class="software-card">
+                                <div class="software-icon">📽️</div>
+                                <h4>PowerPoint</h4>
+                                <p><strong>Kategori:</strong> Presentation<br>
+                                <strong>Fungsi:</strong> Membuat slide presentasi, proposal, pitching.<br>
+                                <strong>Fitur:</strong> Slide design, animasi, transisi, multimedia.<br>
+                                <strong>Alternatif:</strong> Google Slides, Canva Presentation.</p>
+                            </div>
+                        </div>
+                        
+                        <h4 style="color: #764ba2; margin: 1.5rem 0 1rem;">🌐 Aplikasi Internet</h4>
+                        <div class="software-grid">
+                            <div class="software-card">
+                                <div class="software-icon">🌐</div>
+                                <h4>Web Browser</h4>
+                                <p><strong>Fungsi:</strong> Mengakses website, browsing internet, online shopping, streaming.<br>
+                                <strong>Browser Populer:</strong><br>
+                                • Google Chrome (paling populer, cepat)<br>
+                                • Mozilla Firefox (privacy-focused)<br>
+                                • Microsoft Edge (built-in Windows)<br>
+                                • Safari (untuk Mac)<br>
+                                • Opera, Brave</p>
+                            </div>
+                            
+                            <div class="software-card">
+                                <div class="software-icon">💬</div>
+                                <h4>Aplikasi Komunikasi</h4>
+                                <p><strong>Email Client:</strong> Outlook, Gmail, Thunderbird<br>
+                                <strong>Messaging:</strong> WhatsApp, Telegram, Discord, Slack<br>
+                                <strong>Video Call:</strong> Zoom, Google Meet, Microsoft Teams, Skype<br>
+                                <strong>Fungsi:</strong> Komunikasi jarak jauh, meeting online, kolaborasi tim.</p>
+                            </div>
+                        </div>
+                        
+                        <h4 style="color: #764ba2; margin: 1.5rem 0 1rem;">🎨 Aplikasi Multimedia</h4>
+                        <div class="software-grid">
+                            <div class="software-card">
+                                <div class="software-icon">🎵</div>
+                                <h4>Media Player</h4>
+                                <p><strong>Fungsi:</strong> Memutar file audio (MP3, WAV, FLAC) dan video (MP4, MKV, AVI).<br>
+                                <strong>Software Populer:</strong><br>
+                                • VLC Media Player (gratis, support semua format)<br>
+                                • Windows Media Player (built-in)<br>
+                                • PotPlayer, KMPlayer<br>
+                                <strong>Fitur:</strong> Playlist, equalizer, subtitle, screenshot.</p>
+                            </div>
+                            
+                            <div class="software-card">
+                                <div class="software-icon">🎨</div>
+                                <h4>Editor Foto & Grafis</h4>
+                                <p><strong>Professional:</strong><br>
+                                • Adobe Photoshop (industry standard)<br>
+                                • Adobe Illustrator (vector graphics)<br>
+                                <strong>Gratis:</strong><br>
+                                • GIMP (alternative Photoshop gratis)<br>
+                                • Paint.NET (simple, user-friendly)<br>
+                                • Inkscape (vector, gratis)<br>
+                                <strong>Fungsi:</strong> Edit foto, desain grafis, manipulasi gambar.</p>
+                            </div>
+                            
+                            <div class="software-card">
+                                <div class="software-icon">🎬</div>
+                                <h4>Editor Video</h4>
+                                <p><strong>Professional:</strong><br>
+                                • Adobe Premiere Pro<br>
+                                • Final Cut Pro (Mac only)<br>
+                                • DaVinci Resolve (color grading)<br>
+                                <strong>Pemula:</strong><br>
+                                • Filmora, CapCut<br>
+                                <strong>Fungsi:</strong> Edit video, cutting, transisi, color correction, export.</p>
+                            </div>
+                        </div>
+                        
+                        <h4 style="color: #764ba2; margin: 1.5rem 0 1rem;">🛡️ Aplikasi Keamanan</h4>
+                        <div class="software-grid">
+                            <div class="software-card">
+                                <div class="software-icon">🛡️</div>
+                                <h4>Antivirus</h4>
+                                <p><strong>Fungsi:</strong> Melindungi komputer dari virus, malware, ransomware, spyware.<br>
+                                <strong>Antivirus Populer:</strong><br>
+                                • Windows Defender (built-in, gratis)<br>
+                                • Avast, AVG (gratis)<br>
+                                • Kaspersky, Norton (berbayar)<br>
+                                <strong>Penting:</strong> Selalu update antivirus secara berkala!</p>
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 1.5rem; padding: 1.5rem; background: #f8f9ff; border-radius: 10px; border-left: 4px solid #667eea;">
+                            <h4 style="color: #667eea; margin-bottom: 1rem;">💡 Tips Memilih Software:</h4>
+                            <ul style="line-height: 1.8;">
+                                <li>✓ <strong>Sesuaikan dengan kebutuhan:</strong> Jangan install software yang tidak diperlukan</li>
+                                <li>✓ <strong>Download dari sumber resmi:</strong> Hindari software bajakan yang bisa mengandung virus</li>
+                                <li>✓ <strong>Perhatikan spesifikasi:</strong> Pastikan komputer Anda memenuhi system requirements</li>
+                                <li>✓ <strong>Update berkala:</strong> Selalu update software untuk keamanan dan fitur terbaru</li>
+                                <li>✓ <strong>Coba versi gratis dulu:</strong> Banyak software premium punya versi trial atau alternatif gratis</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <button onclick="showPage('home')" class="btn-back">← Kembali ke Beranda</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman Quiz -->
+        <section id="quiz" class="page">
+            <div class="container">
+                <div class="content-wrapper fade-in">
+                    <h2>✏️ Latihan Interaktif</h2>
+                    
+                    <div id="quiz-start" class="quiz-start">
+                        <p class="quiz-intro">Uji pemahaman Anda tentang materi komputer dasar dengan mengerjakan quiz ini!</p>
+                        <button onclick="startQuiz()" class="btn-start-quiz">Mulai Quiz</button>
+                    </div>
+
+                    <div id="quiz-container" style="display: none;">
+                        <div class="quiz-header">
+                            <div class="quiz-progress">
+                                <span>Soal <span id="current-question">1</span> dari <span id="total-questions">25</span></span>
+                            </div>
+                            <div class="quiz-score">
+                                <span>Skor: <span id="current-score">0</span></span>
+                            </div>
+                        </div>
+
+                        <div id="question-container" class="question-container">
+                            <h3 id="question-text"></h3>
+                            <div id="options-container" class="options-container"></div>
+                        </div>
+
+                        <div id="feedback" class="feedback" style="display: none;"></div>
+                        
+                        <button id="next-btn" onclick="nextQuestion()" style="display: none;" class="btn-next">Soal Berikutnya →</button>
+                    </div>
+
+                    <div id="quiz-result" style="display: none;">
+                        <div class="result-card">
+                            <h3>🎉 Quiz Selesai!</h3>
+                            <div class="final-score">
+                                <p>Skor Akhir Anda:</p>
+                                <div class="score-display">
+                                    <span id="final-score">0</span> / <span id="max-score">25</span>
+                                </div>
+                            </div>
+                            <p id="result-message"></p>
+                            <div class="result-buttons">
+                                <button onclick="restartQuiz()" class="btn-restart">🔄 Ulangi Quiz</button>
+                                <button onclick="showPage('home')" class="btn-back">← Kembali ke Beranda</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button onclick="showPage('home')" class="btn-back" id="back-from-quiz">← Kembali ke Beranda</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Hardware -->
+    <div id="hardware-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Belajar Komputer Dasar. Website Edukatif untuk Pemula.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
